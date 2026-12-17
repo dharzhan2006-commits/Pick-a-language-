@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick a Language: Python, Java, C++ and SQL for Beginners</title>
+<meta name="description" content="Compare Python, Java, C++ and SQL, see starter code, and follow a simple roadmap.">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#14213d;--muted:#55607a;--line:#d6dcea;--accent:#2b59c3;--code-bg:#101828;--code-ink:#e6edf7;--gold:#f2b01e}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1424;--card:#172038;--ink:#eef2fb;--muted:#a3aec8;--line:#2b3756;--accent:#8fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:1.7rem;margin:0 0 8px}
+header{padding:48px 0 24px}
+header p{color:var(--muted);max-width:60ch;font-size:1.1rem}
+section{padding:32px 0;border-top:1px solid var(--line)}
+.muted{color:var(--muted)}
+.goals,.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+button{font:inherit;cursor:pointer}
+.goal,.tab{padding:10px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:600}
+.goal:hover{border-color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#pick{padding:14px 18px;border-left:6px solid var(--gold);background:var(--card);border-radius:8px;min-height:56px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.panel h3{margin:0 0 4px;font-size:1.4rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--muted);margin:8px 0 14px}
+pre{margin:12px 0;padding:16px;border-radius:10px;background:var(--code-bg);color:var(--code-ink);overflow-x:auto;font:14px/1.55 ui-monospace,Consolas,Menlo,monospace}
+.copy{padding:8px 14px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:600}
+ol{padding-left:22px}
+li{margin:6px 0}
+footer{padding:28px 0 44px;color:var(--muted);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Which programming language should you learn first?</h1>
+<p>Answer one question, see starter code for each language, and follow a short roadmap.</p>
+</div></header>
+<main class="wrap">
+<section>
+<h2>What do you want to build?</h2>
+<div class="goals" id="goals"></div>
+<div id="pick" aria-live="polite">Choose a goal to see a recommendation.</div>
+</section>
+<section>
+<h2>Starter code</h2>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="panel" id="panel"></div>
+</section>
+<section>
+<h2>Your first 30 days</h2>
+<ol>
+<li>Days 1 to 7: install the tools and write ten tiny programs that print and calculate.</li>
+<li>Days 8 to 14: learn variables, conditions, loops, and functions.</li>
+<li>Days 15 to 21: learn lists, dictionaries or tables, and read data from a file.</li>
+<li>Days 22 to 30: build one small project and put it on GitHub.</li>
+</ol>
+</section>
+</main>
+<footer><div class="wrap">Practice a little every day.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
